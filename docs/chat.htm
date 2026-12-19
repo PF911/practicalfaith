@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chatter Bear | Practical Faith</title>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WFLHGT7168"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-WFLHGT7168');
+  </script>
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: 0 0 24px;
+      font-family: Georgia, 'Times New Roman', serif;
+      background: linear-gradient(160deg, #FFE800 0%, #FC8F00 100%);
+      color: #7A3800;
+    }
+
+    .header {
+      padding: 18px 16px 0;
+      text-align: center;
+    }
+
+    .header img {
+      display: block;
+      max-width: 100%;
+      max-height: 180px;
+      max-height: min(180px, 18svh);
+      width: auto;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    .tagline {
+      margin: 6px 16px 20px;
+      font-size: clamp(.95rem, 2.2vw, 1.2rem);
+      font-style: italic;
+      letter-spacing: .2px;
+      text-align: center;
+    }
+
+    main {
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 clamp(12px, 2.5vw, 28px);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      color: #3e1d00;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      line-height: 1.12;
+    }
+
+    .intro {
+      margin: 0 0 18px;
+      font-size: clamp(.92rem, 1.6vw, 1.05rem);
+      line-height: 1.45;
+    }
+
+    /* Center the video and preserve its 16:9 proportions. */
+    .avatar-frame {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      border-radius: 16px;
+      box-shadow: 0 6px 26px rgba(100, 40, 0, .24);
+      background: #fff;
+    }
+
+    .avatar-frame iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* On desktop, size the video to fit both the width and available height. */
+    @media (min-width: 900px) and (min-height: 680px) {
+      .avatar-frame {
+        max-width: min(1440px, calc((100svh - min(180px, 18svh) - 170px) * 16 / 9));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header {
+        padding-top: 12px;
+      }
+
+      .tagline {
+        margin-bottom: 16px;
+      }
+
+      .intro {
+        margin-bottom: 14px;
+      }
+
+      .avatar-frame {
+        border-radius: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <img src="images/banner.png" alt="Practical Faith">
+  </header>
+
+  <p class="tagline">Making the Bible Relevant for Today's Living</p>
+
+  <main>
+    <h1>Chatter Bear</h1>
+    <p class="intro">Allow microphone access when prompted to speak with the avatar.</p>
+
+    <div class="avatar-frame">
+      <iframe
+        src="https://embed.liveavatar.com/v1/2413d900-9ac8-43b1-b47a-769c4327389b?orientation=horizontal"
+        allow="microphone"
+        title="Chatter Bear LiveAvatar">
+      </iframe>
+    </div>
+  </main>
+</body>
+</html>
